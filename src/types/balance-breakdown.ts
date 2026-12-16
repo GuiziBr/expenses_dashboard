@@ -52,5 +52,4 @@ export interface BreakdownView {
 
 /** What the user selected: one ranked item, or the whole Other group. */
 export type BreakdownSelection =
-	| { kind: "item"; rank: number }
-	| { kind: "other" }
+	{ kind: "item"; rank: number } | { kind: "other" }
